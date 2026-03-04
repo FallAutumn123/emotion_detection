@@ -1,0 +1,11 @@
+Happily_Surprised
+Happily_Disgusted
+Sadly_Fearful
+Sadly_Angry
+Sadly_Surprised
+Sadly_Disgusted
+Fearfully_Angry
+Fearfully_Surprised
+Angrily_Surprised
+Angrily_Disgusted
+Disgustedly_Surprised

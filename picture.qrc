@@ -1,0 +1,14 @@
+<RCC>
+  <qresource prefix="background">
+    <file>icon/app.png</file>
+    <file>icon/background.jpg</file>
+    <file>icon/compound.png</file>
+    <file>icon/dir.png</file>
+    <file>icon/dirs.png</file>
+    <file>icon/light.png</file>
+    <file>icon/power.png</file>
+    <file>icon/shexiangtou.png</file>
+    <file>icon/shipinwenjian.png</file>
+    <file>icon/zhutu.png</file>
+  </qresource>
+</RCC>
