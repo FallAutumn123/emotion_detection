@@ -140,7 +140,7 @@ class MainWindow(QMainWindow):
             self.db_handler = DatabaseHandler(
                 host="localhost",
                 user="root",
-                password="20021124",
+                password="********",
                 database="emodb"
             )
         except Error as e:
